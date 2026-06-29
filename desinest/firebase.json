@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "public": "./",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "server.ps1",
+      "service-account.json",
+      "firebase.exe"
+    ]
+  }
+}

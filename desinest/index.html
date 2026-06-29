@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="thedesinest | A nest of thoughtful gifts. Bespoke luxury gift hampers customized for Poojas, Birthdays, and Kitty Parties in Hyderabad.">
+    <title>thedesinest | Luxury Custom Hampers</title>
+    <!-- Google Fonts: Outfit (modern sans-serif) & Playfair Display (luxurious heading) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sparkle Particles Canvas Overlay -->
+    <canvas id="sparkle-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="glass-header">
+        <div class="header-container">
+            <div class="logo-wrapper">
+                <img src="assets/logo.png" alt="thedesinest logo" class="nav-logo-img">
+                <span class="logo-text">thedesinest</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#showcase" class="nav-link">Hampers</a>
+                <a href="#customizer" class="nav-link">Custom Design</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+919502800611" class="header-call-btn">
+                    <i data-lucide="phone"></i>
+                    <span>Call Now</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN VIEWS -->
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-logo-box reveal-fade">
+                    <img src="assets/logo.png" alt="thedesinest Large Logo" class="hero-logo-img">
+                </div>
+                <div class="hero-text-content reveal-fade">
+                    <h1 class="hero-title">thedesinest</h1>
+                    <p class="hero-tagline">A nest of thoughtful gifts…</p>
+                    
+                    <div class="hero-attributes">
+                        <div class="attr-pill">
+                            <i data-lucide="sparkles"></i>
+                            <span>Poojas</span>
+                        </div>
+                        <div class="attr-pill">
+                            <i data-lucide="gift"></i>
+                            <span>Birthdays</span>
+                        </div>
+                        <div class="attr-pill">
+                            <i data-lucide="glass-water"></i>
+                            <span>Kitty parties</span>
+                        </div>
+                        <div class="attr-pill highlight">
+                            <i data-lucide="mail"></i>
+                            <span>Customization Available</span>
+                        </div>
+                        <div class="attr-pill">
+                            <i data-lucide="map-pin"></i>
+                            <span>Hyderabad</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#showcase" class="btn btn-primary">
+                            <span>Explore Hampers</span>
+                            <i data-lucide="arrow-down"></i>
+                        </a>
+                        <a href="#customizer" class="btn btn-secondary">
+                            <span>Inquire Customization</span>
+                            <i data-lucide="edit-3"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Animated Scroll Indicator -->
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="section-header reveal-fade">
+                    <h2 class="section-title">The Art of Gifting</h2>
+                    <p class="section-subtitle">Crafting premium customized experiences for your most precious moments</p>
+                </div>
+                <div class="about-content-box reveal-fade">
+                    <p class="about-para">
+                        At <strong>thedesinest</strong>, we believe that gifts are more than just items—they are expressions of love, gratitude, and culture. We specialize in designing luxurious, highly curated hampers that fuse traditional charm with contemporary elegance. Whether it's a spiritual Pooja ceremony, an intimate birthday milestone, saree functions, or a lively kitty party, our hand-wrapped gift hampers are tailored to leave lasting impressions.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ALTERNATING PRODUCT SHOWCASE -->
+        <section id="showcase" class="showcase-section">
+            <div class="section-header reveal-fade">
+                <h2 class="section-title">Signature Collections</h2>
+                <p class="section-subtitle">Scroll to discover our curated luxury hampers</p>
+            </div>
+
+            <div class="showcase-list">
+                
+                <!-- Product 1: Image Left, Info Right -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="assets/hamper2.png" alt="Festive Pooja Assortment" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Ceremonial Gifting</span>
+                        <h3 class="product-title">Traditional Festive Pooja Box</h3>
+                        <p class="product-description">
+                            A spiritual collection specially curated for Poojas, housewarmings, saree functions, and traditional events. This hamper features exquisite cow-motif storage canisters, printed ethnic cushion covers, decorative bangles, and ceremonial accessories wrapped in premium fabric bindings.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="heart" class="heart-accent"></i> Festive Favourite</span>
+                            <span class="meta-item"><i data-lucide="package"></i> Complete Kit</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Customize This Gift <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 2: Image Right, Info Left -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="assets/hamper4.png" alt="Cozy Evening Surprise" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Cozy Celebrations</span>
+                        <h3 class="product-title">Fairy Lights Evening Hamper</h3>
+                        <p class="product-description">
+                            Wrap your close ones in cozy evening vibes. This twilight hamper contains warm ambient fairy lights, a premium ceramic mug, a jar of classic hazelnut chocolate spread, an on-the-go mini nail bar manicure set, and hand-folded envelope cards. A stellar choice for birthdays and late-night surprises.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="sparkles" class="star-accent"></i> Ambient Lighting</span>
+                            <span class="meta-item"><i data-lucide="gift"></i> Popular Choice</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Customize This Gift <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 3: Image Left, Info Right -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="assets/hamper1.jpg" alt="Teddy & Blooms Carryall" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Sweet Milestones</span>
+                        <h3 class="product-title">Teddy & Blooms Leather Carrier</h3>
+                        <p class="product-description">
+                            Styled inside a premium tan leather handbasket, this elegant hamper features a plush cream teddy bear, customized planners, delicious chocolates, and is decorated with fresh rose blooms and eucalyptus sprays. Designed for birthdays, anniversaries, and personal milestones.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="smile" class="heart-accent"></i> Childlike Joy</span>
+                            <span class="meta-item"><i data-lucide="briefcase"></i> Leather Basket</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Customize This Gift <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 4: Image Right, Info Left -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="assets/hamper3.png" alt="Bespoke Return Bags" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Event Customizations</span>
+                        <h3 class="product-title">Bespoke Event Return Bags</h3>
+                        <p class="product-description">
+                            Premium handcrafted fabric return bags and accessories for bulk events, wedding functions, kitty parties, and corporate get-togethers. Featuring custom-woven bags, printed pouches, traditional boxes, and decorative bracelets customized exactly to your colors and themes.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="users"></i> Bulk Pricing</span>
+                            <span class="meta-item"><i data-lucide="palette"></i> Color Matching</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Inquire Bulk Orders <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 5: Image Left, Info Right -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop" alt="Botanical Self-Care Box" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Luxury Self-Care</span>
+                        <h3 class="product-title">Botanical Wellness Box</h3>
+                        <p class="product-description">
+                            A premium wellness retreat packed inside an organic box. Features lavender essential oils, botanical hand-crafted soaps, healing bath salts, an amber-glass scented candle, and preserved eucalyptus. Excellent for pampering friends or as return favors for kitty parties.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="leaf" class="leaf-accent"></i> 100% Organic</span>
+                            <span class="meta-item"><i data-lucide="shield-check"></i> Aromatherapy</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Customize This Gift <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Product 6: Image Right, Info Left -->
+                <div class="alternating-row reveal-row">
+                    <div class="row-image-side">
+                        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?q=80&w=800&auto=format&fit=crop" alt="Gold Ribbon Chocolate Basket" class="product-showcase-img">
+                    </div>
+                    <div class="row-text-side">
+                        <span class="product-label">Gourmet Pleasures</span>
+                        <h3 class="product-title">Gold Ribbon Gourmet Basket</h3>
+                        <p class="product-description">
+                            Celebrate in luxury with this gold-wrapped collection of assorted premium dark chocolate truffles, custom dry-fruit jars, and gourmet cookies. Bound together with a large satin gold ribbon. Perfect for festive celebrations, birthdays, and elite corporate return favors.
+                        </p>
+                        <div class="product-meta">
+                            <span class="meta-item"><i data-lucide="award" class="star-accent"></i> Ultra Premium</span>
+                            <span class="meta-item"><i data-lucide="chef-hat"></i> Handpicked Treats</span>
+                        </div>
+                        <a href="#customizer" class="product-action-btn">Customize This Gift <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CUSTOMIZATION INQUIRY FORM -->
+        <section id="customizer" class="customizer-section-form">
+            <div class="customizer-container">
+                <div class="customizer-split glass-card">
+                    
+                    <!-- Left: Form Info -->
+                    <div class="customizer-form-info">
+                        <i data-lucide="sparkles" class="form-sparkle-icon"></i>
+                        <h3>💌 Customization Lab</h3>
+                        <p>Let us turn your ideas into reality. Whether it is a traditional Pooja kit, custom bags, or customized chocolates, tell us your needs and budget, and we'll craft the perfect nest of gifts.</p>
+                        
+                        <div class="form-bullet-points">
+                            <div class="bullet-point">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>Curated to match color schemes and themes</span>
+                            </div>
+                            <div class="bullet-point">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>Bulk pricing for kitty parties & housewarmings</span>
+                            </div>
+                            <div class="bullet-point">
+                                <i data-lucide="check-circle-2"></i>
+                                <span>Fast delivery in Hyderabad and surrounding areas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form inputs -->
+                    <form class="customizer-inquiry-form" id="custom-inquiry-form">
+                        <div class="form-group">
+                            <label for="user-name">Your Name</label>
+                            <input type="text" id="user-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="user-phone">Phone Number</label>
+                            <input type="text" id="user-phone" placeholder="e.g. +91 95028 00611" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="occasion-type">Occasion</label>
+                                <select id="occasion-type" required>
+                                    <option value="" disabled selected>Select Occasion</option>
+                                    <option value="Pooja Function">Pooja Ceremony</option>
+                                    <option value="Birthday Gift">Birthday Celebration</option>
+                                    <option value="Kitty Party">Kitty Party Favors</option>
+                                    <option value="Saree Function">Saree Function</option>
+                                    <option value="House Warming">House Warming</option>
+                                    <option value="Custom Hamper">Other Special Event</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget-range">Budget per Hamper</label>
+                                <select id="budget-range" required>
+                                    <option value="Under ₹1,000">Under ₹1,000</option>
+                                    <option value="₹1,000 - ₹2,000" selected>₹1,000 - ₹2,000</option>
+                                    <option value="₹2,000 - ₹3,500">₹2,000 - ₹3,500</option>
+                                    <option value="₹3,500+">₹3,500+ (Luxury)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="custom-details">Gift Details & Requests</label>
+                            <textarea id="custom-details" rows="4" placeholder="Describe the style, colors, items, or number of hampers you would like to customize..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-form-btn">
+                            <span>Send Custom Inquiry</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-top-details">
+                <div class="footer-brand">
+                    <img src="assets/logo.png" alt="thedesinest Footer Logo" class="footer-logo-img">
+                    <h4>thedesinest</h4>
+                    <p class="brand-subtext">A nest of thoughtful gifts…</p>
+                </div>
+                
+                <div class="footer-contacts">
+                    <h5 class="footer-section-title">Get In Touch</h5>
+                    <div class="contact-links-grid">
+                        
+                        <!-- Phone Number -->
+                        <a href="tel:+919502800611" class="contact-card">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Call / WhatsApp</span>
+                                <span class="contact-value">📲 +91 9502800611</span>
+                            </div>
+                        </a>
+
+                        <!-- Instagram ID -->
+                        <a href="https://www.instagram.com/thedesinest_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i data-lucide="instagram"></i>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Follow Us</span>
+                                <span class="contact-value">@thedesinest_</span>
+                            </div>
+                        </a>
+
+                        <!-- Location -->
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">📍 Hyderabad, India</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 thedesinest. All rights reserved. Handwrapped with love.</p>
+                <div class="design-label">Designed with 🌸 for local Indian ceremonies</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+
+    <!-- Firebase SDK & Analytics Config -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+      import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-analytics.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyD1D2ZNONkAB0dap4ZzFdBXYbBAGF2hGdQ",
+        authDomain: "thedesinest-e188d.firebaseapp.com",
+        projectId: "thedesinest-e188d",
+        storageBucket: "thedesinest-e188d.firebasestorage.app",
+        messagingSenderId: "413172980043",
+        appId: "1:413172980043:web:fbb5a93545fa5fa59db0ce",
+        measurementId: "G-NGZY9JLKLQ"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const analytics = getAnalytics(app);
+      console.log("Firebase initialized successfully! 🚀");
+    </script>
+</body>
+</html>
